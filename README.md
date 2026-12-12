@@ -99,9 +99,11 @@ Backend Setup
    
    npm install
 
-4. Make sure your MySQL database is configured and the required database and tables are available.
+4. Configure your MySQL database connection in "server/config/db.js".
 
-5. Start the backend:
+5. Create the required database and tables before starting the backend.
+
+6. Start the backend:
    
    npm start
 
@@ -111,6 +113,6 @@ Database
 
 The application uses MySQL to store user accounts, movies, TV shows, categories, and watchlist information.
 
-The database name is `watch_movietv_tracker`.
+The database name is "watch_movietv_tracker".
 
-Before running the backend, create the database and required tables, then configure the database connection in `server/config/db.js`.
+Note: The SQL database schema is not included in this repository. The required database and tables must be created separately before running the application.
