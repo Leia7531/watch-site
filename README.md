@@ -132,4 +132,3 @@ The application uses MySQL to store user accounts, movies, TV shows, categories,
 The database name is `watch_movietv_tracker`.
 
 **Note:** The SQL database schema is not included in this repository. The required database and tables must be created separately before running the application.
-Note: The SQL database schema is not included in this repository. The required database and tables must be created separately before running the application.
