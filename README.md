@@ -1,18 +1,30 @@
 Watch Site
 
-A web-based movie and TV show browsing application built with React.
+A web-based movie and TV show browsing and tracking application built with React and Node.js.
 
 Overview
 
-Watch Site is a web application designed to provide users with an interface for exploring and browsing movies and TV shows.
+Watch Site is a full-stack web application that allows users to explore movies and TV shows, manage their personal watchlists, and keep track of the content they are currently watching or have already watched.
 
-The project focuses on building an interactive user experience using React and modern frontend libraries.
+The application also includes authentication features and an administration interface for managing movies and TV shows.
+
+Features
+
+- Browse movies and TV shows.
+- View detailed information about movies and series.
+- User registration and login.
+- Secure password hashing.
+- Add and remove movies and TV shows from personal watchlists.
+- Organize content into current and watched lists.
+- Browse content by categories.
+- Admin panel for adding, editing, and deleting movies and TV shows.
+- Upload and display movie and TV show images.
 
 Technologies Used
 
 Frontend
 
-- React
+- React.js
 - JavaScript
 - Material UI (MUI)
 - React Router
@@ -21,23 +33,41 @@ Frontend
 
 Backend
 
-- Node.js (if confirmed by the server implementation)
+- Node.js
+- Express.js
+- MySQL
+- Multer
+- bcrypt
+- CORS
 
 Project Structure
 
-- "frontend/" – Frontend application files.
-- "server/" – Backend application files.
-- "src/" – React source code.
-- "public/" – Static assets.
+watch-site/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── auth/
+│   ├── c/
+│   ├── data/
+│   ├── pages/
+│   └── styles/
+├── server/
+│   ├── config/
+│   ├── images/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+├── package.json
+└── README.md
 
 Getting Started
 
 Prerequisites
 
-- Node.js
-- npm
+- Node.js and npm
+- MySQL
 
-Installation
+Frontend Setup
 
 1. Clone the repository:
    
@@ -47,7 +77,7 @@ Installation
    
    cd watch-site
 
-3. Install dependencies:
+3. Install frontend dependencies:
    
    npm install
 
@@ -55,6 +85,32 @@ Installation
    
    npm start
 
-5. Open your browser and visit:
+The frontend will be available at "http://localhost:3000".
+
+Backend Setup
+
+1. Open a second terminal.
+
+2. Navigate to the server directory:
    
-   "http://localhost:3000"
+   cd server
+
+3. Install backend dependencies:
+   
+   npm install
+
+4. Make sure your MySQL database is configured and the required database and tables are available.
+
+5. Start the backend:
+   
+   npm start
+
+The backend runs on port "5000".
+
+Database
+
+The application uses MySQL to store user accounts, movies, TV shows, categories, and watchlist information.
+
+The database name is `watch_movietv_tracker`.
+
+Before running the backend, create the database and required tables, then configure the database connection in `server/config/db.js`.
