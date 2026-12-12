@@ -1,14 +1,14 @@
-Watch Site
+# Watch Site
 
 A web-based movie and TV show browsing and tracking application built with React and Node.js.
 
-Overview
+## Overview
 
 Watch Site is a full-stack web application that allows users to explore movies and TV shows, manage their personal watchlists, and keep track of the content they are currently watching or have already watched.
 
 The application also includes authentication features and an administration interface for managing movies and TV shows.
 
-Features
+## Features
 
 - Browse movies and TV shows.
 - View detailed information about movies and series.
@@ -20,9 +20,9 @@ Features
 - Admin panel for adding, editing, and deleting movies and TV shows.
 - Upload and display movie and TV show images.
 
-Technologies Used
+## Technologies Used
 
-Frontend
+### Frontend
 
 - React.js
 - JavaScript
@@ -31,7 +31,7 @@ Frontend
 - React Icons
 - React Slick
 
-Backend
+### Backend
 
 - Node.js
 - Express.js
@@ -40,8 +40,9 @@ Backend
 - bcrypt
 - CORS
 
-Project Structure
+## Project Structure
 
+```text
 watch-site/
 ├── public/
 ├── src/
@@ -59,60 +60,76 @@ watch-site/
 │   └── package.json
 ├── package.json
 └── README.md
+```
 
-Getting Started
+## Getting Started
 
-Prerequisites
+### Prerequisites
 
 - Node.js and npm
 - MySQL
 
-Frontend Setup
+### Frontend Setup
 
 1. Clone the repository:
-   
+
+   ```bash
    git clone https://github.com/Leia7531/watch-site.git
+   ```
 
 2. Navigate to the project directory:
-   
+
+   ```bash
    cd watch-site
+   ```
 
 3. Install frontend dependencies:
-   
+
+   ```bash
    npm install
+   ```
 
 4. Start the development server:
-   
+
+   ```bash
    npm start
+   ```
 
-The frontend will be available at "http://localhost:3000".
+The frontend will be available at `http://localhost:3000`.
 
-Backend Setup
+### Backend Setup
 
 1. Open a second terminal.
 
 2. Navigate to the server directory:
-   
+
+   ```bash
    cd server
+   ```
 
 3. Install backend dependencies:
-   
-   npm install
 
-4. Configure your MySQL database connection in "server/config/db.js".
+   ```bash
+   npm install
+   ```
+
+4. Configure your MySQL database connection in `server/config/db.js`.
 
 5. Create the required database and tables before starting the backend.
 
 6. Start the backend:
-   
+
+   ```bash
    npm start
+   ```
 
-The backend runs on port "5000".
+The backend runs on port `5000`.
 
-Database
+### Database
 
 The application uses MySQL to store user accounts, movies, TV shows, categories, and watchlist information.
 
-The database name is "watch_movietv_tracker".
+The database name is `watch_movietv_tracker`.
 
+**Note:** The SQL database schema is not included in this repository. The required database and tables must be created separately before running the application.
 Note: The SQL database schema is not included in this repository. The required database and tables must be created separately before running the application.
